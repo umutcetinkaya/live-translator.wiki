@@ -35,14 +35,13 @@ On a Mac with less than 16 GB of memory, `model` is `mlx-community/translategemm
 | `gemini_api_key` | string | `""` | Gemini key, for translation and Gemini voices. |
 | `anthropic_api_key` | string | `""` | Anthropic key, for Claude translation. |
 | `source_locale` | string | `"en-US"` | Spoken language, as a locale from [Languages](Languages) (for example `ja-JP`). |
-| `source_lang` | string | `"en"` | Not set by the panel. The spoken language comes from `source_locale`. |
 | `target_lang` | string | `"tr"` | Target language code from [Languages](Languages) (for example `de`). |
 | `tts_provider` | string | `"piper"`; `"system"` on a fresh install where the free mode runs | Voice provider: `system`, `piper`, `openai` or `gemini`. |
 | `tts_voice` | string | `"marin"` | OpenAI voice name. Old names are mapped (nova to marin, onyx to cedar, fable to verse). |
 | `tts_voice_system` | string | not set (`""`) | Identifier of the chosen macOS voice. Empty means "Best available". Written by Settings. |
 | `tts_speed` | number | `1.0` | Speech speed. The Settings slider covers 0.5 to 2.0. OpenAI caps it at 1.5. |
 | `tts_enabled` | boolean | `false`; `true` on a fresh install | Whether translations are read aloud. Remembered when you toggle TTS. |
-| `speech_level` | number | not set (`0.92`) | Starting loudness of the spoken translation, 0.0 to 1.0. The panel's Voice slider changes it live but does not save it. |
+| `speech_level` | number | not set (`0.92`) | Starting loudness of the spoken translation, 0.0 to 1.0. The panel's Voice slider changes it live and saves it. |
 | `realtime_mode` | boolean | `false` | Stream audio to OpenAI's Realtime Translation model. Settings only saves `true` with the OpenAI provider. Takes effect after a restart. |
 | `check_for_updates` | boolean | `true` | Ask GitHub once per launch whether a newer release exists. |
 

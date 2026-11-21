@@ -72,7 +72,7 @@ Commit `bb47136` (Turkish, Dutch and Polish) is a complete example. It touched t
 2. **`src/providers/piper.py`**: add the voice to `PIPER_VOICES` (code to voice name) and `PIPER_PATHS` (code to its path in the `rhasspy/piper-voices` repository). Skip this if Piper has no voice for the language.
 3. **`tests/test_languages.py`**: add assertions for the new source locale, the target code, `LANGUAGE_NAMES`, the TranslateGemma code returned by `_language_code`, and the Piper voice and path.
 
-TranslateGemma must support the language pair. The system voice, OpenAI and Gemini voices need no code change. If you add a Piper voice, consider adding it to `scripts/download_models.sh` too, so `make models` fetches it.
+TranslateGemma must support the language pair. The system voice, OpenAI and Gemini voices need no code change. If you add a Piper voice, add it to `scripts/download_models.sh` too (a test checks this), so `make models` fetches it.
 
 Add a line to `CHANGELOG.md` under [Unreleased], and update the language lists in the README files.
 
